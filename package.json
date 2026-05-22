@@ -11,7 +11,7 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "spike": "tsx --env-file-if-exists=.env src/spike.ts"
+    "spike": "tsx --env-file-if-exists=.env spike/sync-roundtrip.ts"
   },
   "license": "MIT",
   "private": true,
