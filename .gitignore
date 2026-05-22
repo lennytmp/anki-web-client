@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+
+# Test account credentials — keep out of git
+.env
+.env.local
